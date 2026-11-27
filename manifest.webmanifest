@@ -1,0 +1,1 @@
+{"name":"CineLog — 視聴記録","short_name":"CineLog","description":"映画とドラマの視聴記録","lang":"ja","start_url":"./","scope":"./","display":"standalone","background_color":"#f7f6f2","theme_color":"#f7f6f2","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
